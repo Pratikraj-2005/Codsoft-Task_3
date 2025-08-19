@@ -1,44 +1,24 @@
-🧮 Basic Calculator Web App
-A simple and clean calculator built using HTML, CSS, and JavaScript. This beginner-friendly project demonstrates how to create an interactive and responsive calculator interface that performs basic arithmetic operations like addition, subtraction, multiplication, and division.
+## Basic Calculator
 
-🚀 Features
-Basic arithmetic operations: +, -, ×, ÷
-Clear display and backspace functionality
-Responsive layout for different screen sizes
-Clean and user-friendly UI
-(Optional) Keyboard input support
-🛠️ Tech Stack
-HTML5 – For the basic structure
-CSS3 – For styling and layout
-JavaScript (ES6) – For logic and interactivity
-📂 Project Structure
-Calculator/ ├── index.html # Main HTML file
-├── style.css # Styling of the calculator
-└── script.js # JavaScript logic
+A simple calculator web application built using HTML, CSS, and JavaScript.
+This project features an interactive interface with buttons for basic arithmetic operations and a display screen to show user input and results.
 
-🔧 How to Run Locally
-Clone the repository: git clone https://github.com/aditya2204200/CODSOFT-COMPLETED
+#  📌 Features
 
-Open the project folder: cd Calculator
+Display Screen – Shows user input and results.
 
-Open index.html in your browser:
+Basic Operations – Addition, Subtraction, Multiplication, and Division.
 
-Double-click the file, or
-Use a Live Server extension in VS Code
-📸 Preview
-You can view the live working version here (optional if hosted):
-Live Demo: https://github.com/aditya2204200/CODSOFT-COMPLETED
+Clear & Equals Buttons – To reset or evaluate expressions.
 
-💡 Learnings
-This project helped in understanding:
+Responsive Layout – Buttons aligned using CSS Grid.
 
-DOM manipulation
-Event handling in JavaScript
-Responsive design principles
-Structuring a basic front-end project
-🤝 Contributing
-Contributions, issues, and feature requests are welcome!
-Feel free to open a pull request or an issue.
+Interactive Functionality – Event listeners handle button clicks and perform calculations using operators and conditions.
 
-📜 License
-This project is open-source
+# 🛠️ Technologies Used
+
+HTML5 – For structuring the calculator layout.
+
+CSS3 – For styling and creating the grid-based button layout.
+
+JavaScript (ES6) – For handling user input and performing calculations.
